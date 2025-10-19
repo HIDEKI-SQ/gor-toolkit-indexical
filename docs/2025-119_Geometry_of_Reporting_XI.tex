@@ -1,0 +1,38 @@
+\documentclass[12pt]{article}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\title{報告の幾何学XI：型差の橋渡し── indexicalの非可換性とコンテキスト束縛 (2025-119)}
+\author{HIDEKI}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\section*{概要}
+本稿は、indexical の束縛 (B) と要点抽出 (E) の非可換性を Union-K 上の忠実度差で定量化し、
+Context Ledger（CL）に基づく橋渡し設計を示す。
+
+\section{序章（抜粋）}
+要点抽出 E と文脈束縛 B は一般に可換ではない。
+非可換度は
+\(
+\chi = \big| L_U^{\mathrm{BE}} - L_U^{\mathrm{EB}} \big|
+\)
+で定義される。
+
+\section{定義（抜粋）}
+\(
+L_U(r', r) =
+\frac{|K(r')\cap K(r)|}{|K(r')\cup K(r)|}
+\).
+重み付き忠実度は
+\(
+L_U^{w}=
+\frac{\sum\limits_{k\in K_1\cap K_2} w(k)}
+     {\sum\limits_{k\in K_1\cup K_2} w(k)}
+\).
+
+\input{appendix_A.tex}
+
+\end{document}

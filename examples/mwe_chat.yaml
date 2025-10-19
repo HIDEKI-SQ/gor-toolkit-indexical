@@ -1,0 +1,38 @@
+document:
+  id: "mwe_chat_001"
+  type: "dialogue_log"
+  title: "プロジェクトレビュー対話"
+  content: |
+    [14:30] Alice: 私は今、このプロジェクトの進捗を報告します。
+    [14:32] Bob: さっきの提案について質問があります。この図はどこから来たのですか？
+    [14:35] Alice: それは先週の実験結果です。ここに詳細があります。
+    [14:37] Carol: 私からも補足します。左側のグラフを見てください。
+    [14:42] Alice: 今週末までに、ここでの決定事項をまとめます。
+
+context_ledger:
+  MUST:
+    dialogue_id: "dialogue_20251018_001"
+    timezone: "Asia/Tokyo"
+    turns:
+      - turn_id: 1
+        speaker_id: "user_alice"
+        timestamp: "2025-10-18T14:30:00"
+      - turn_id: 2
+        speaker_id: "user_bob"
+        timestamp: "2025-10-18T14:32:00"
+      - turn_id: 3
+        speaker_id: "user_alice"
+        timestamp: "2025-10-18T14:35:00"
+      - turn_id: 4
+        speaker_id: "user_carol"
+        timestamp: "2025-10-18T14:37:00"
+      - turn_id: 5
+        speaker_id: "user_alice"
+        timestamp: "2025-10-18T14:42:00"
+  SHOULD:
+    location: "Online Meeting (Zoom)"
+    medium: "video_chat"
+    language: "ja"
+  MAY:
+    deictic_policy: "resolve_per_speaker; resolve_now_to(speaker_timestamp)"
+    person_mood_tense_policy: "preserve_original"

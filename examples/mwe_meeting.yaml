@@ -1,0 +1,44 @@
+document:
+  id: "mwe_meeting_001"
+  type: "meeting_minutes"
+  title: "新プロジェクト提案会議"
+  content: |
+    私は今日、ここで新プロジェクトを提案した。
+    この図を見てほしい。新しいアルゴリズムの性能を示している。
+    今週中に決定する予定だ。
+    あなたの意見も聞きたい。
+    この提案は、先月の議論を踏まえたものだ。
+    ここでの合意事項は、来週のレビュー会議で共有する。
+
+context_ledger:
+  MUST:
+    speaker_id: "user_42"
+    timestamp: "2025-10-18T14:30:00"
+    timezone: "Asia/Tokyo"
+    ref_targets:
+      - type: "figure"
+        id: "fig1"
+        description: "新アルゴリズムの性能グラフ"
+      - type: "meeting"
+        id: "meeting_2025_09_18"
+        description: "先月の議論"
+      - type: "meeting"
+        id: "meeting_2025_10_25"
+        description: "来週のレビュー会議"
+  SHOULD:
+    location: "Tokyo HQ - Room A"
+    medium: "meeting"
+    language: "ja"
+    participants:
+      - "user_42"
+      - "user_73"
+      - "user_88"
+  MAY:
+    locale: "ja_JP"
+    deictic_policy: "resolve_here_to(location); resolve_now_to(timestamp)"
+    person_mood_tense_policy: "1st->3rd; present->past"
+    relative_time_policy:
+      week_start: "Monday"
+      resolve_scope: "inclusive_end_of_week"
+      timezone_source: "CL.MUST.timezone"
+    addressee_policy: "non_speaker_participants"

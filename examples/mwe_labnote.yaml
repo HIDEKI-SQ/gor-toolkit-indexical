@@ -1,0 +1,40 @@
+document:
+  id: "mwe_labnote_001"
+  type: "laboratory_notebook"
+  title: "分光測定実験 - 2025年10月18日"
+  content: |
+    今日の測定では、この装置を使用した。
+    サンプルは左側のラックに保管してある。
+    先ほどの結果は予想外だった。
+    この図に示すように、吸収ピークが予測位置からずれている。
+    次回は、今回のデータを踏まえて条件を調整する。
+    ここでの知見は、来月の論文に反映させる予定だ。
+
+context_ledger:
+  MUST:
+    speaker_id: "researcher_a"
+    timestamp: "2025-10-18T16:45:00"
+    timezone: "Asia/Tokyo"
+    ref_targets:
+      - type: "equipment"
+        id: "spectrometer_unit_7"
+        description: "分光光度計ユニット7号機"
+      - type: "figure"
+        id: "fig_exp_20251018_001"
+        description: "吸収スペクトル測定結果"
+      - type: "data"
+        id: "data_20251018_1530"
+        description: "15:30の測定データ"
+  SHOULD:
+    location: "Lab Building C - Room 302"
+    medium: "lab_note"
+    language: "ja"
+  MAY:
+    coordinate_system:
+      type: "laboratory"
+      origin: "entrance"
+      axes:
+        x: "left-right"
+        y: "near-far"
+    deictic_policy: "resolve_here_to(location); resolve_now_to(timestamp)"
+    person_mood_tense_policy: "1st->3rd; present->past"
