@@ -1,0 +1,30 @@
+# .github/workflows/run-indexical.yml
+name: Run gor-toolkit-indexical CLI
+
+on:
+  workflow_dispatch:   # ← 手動実行ボタンで動かせます
+  push:
+    branches: [ main ]
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+
+      - name: Install package
+        run: |
+          pip install -U pip
+          pip install -e .
+
+      - name: Run CLI (meeting example)
+        run: |
+          python -m indexical_bridge.cli \
+            --input examples/mwe_meeting.yaml \
+            --ops "B,E" --preflight strict
