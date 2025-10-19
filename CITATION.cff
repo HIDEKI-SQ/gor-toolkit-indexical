@@ -1,20 +1,17 @@
-{
-  "cff-version": "1.2.0",
-  "title": "gor-toolkit-indexical: Geometry of Reporting XI (2025-119) \u2014 Indexical Bridging Toolkit",
-  "authors": [
-    {
-      "name": "HIDEKI"
-    }
-  ],
-  "date-released": "2025-10-18",
-  "license": "MIT AND CC-BY-4.0",
-  "repository-code": "https://github.com/HIDEKI-SQ/gor-toolkit-indexical",
-  "keywords": [
-    "indexical",
-    "Union-K",
-    "L_U",
-    "chi",
-    "Context Ledger",
-    "Geometry of Reporting"
-  ]
-}
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+type: software
+title: "gor-toolkit-indexical: Geometry of Reporting XI (2025-119) — Indexical Bridging Toolkit"
+version: v1.0.1
+authors:
+  - name: HIDEKI
+  - orcid: "https://orcid.org/0009-0002-0019-6608"
+repository-code: "https://github.com/HIDEKI-SQ/gor-toolkit-indexical"
+license: MIT
+date-released: "2025-10-20"
+keywords:
+  - indexical
+  - Union-K
+  - L_U
+  - chi
+  - Context Ledger
